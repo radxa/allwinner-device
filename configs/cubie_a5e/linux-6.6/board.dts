@@ -7,6 +7,11 @@
 #include "sun55iw3p1.dtsi"
 #define USE_PCIE 1
 
+&{/timer_arch} {
+	/* WFI keeps the system counter running throughout suspend-to-idle. */
+	/delete-property/ arm,no-tick-in-suspend;
+};
+
 /{
 	model = "Radxa Cubie A5E";
 	board = "A527", "A527-CUBIE-A5-AXP717C";
