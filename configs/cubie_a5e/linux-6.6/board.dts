@@ -40,6 +40,10 @@
 	cpu-idle-states = <&CPU_SLEEP_0>;
 };
 
+&{/timer_arch} {
+	/delete-property/ arm,no-tick-in-suspend;
+};
+
 /{
 	model = "Radxa Cubie A5E";
 	board = "A527", "A527-CUBIE-A5-AXP717C";
