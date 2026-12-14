@@ -7,8 +7,40 @@
 #include "sun55iw3p1.dtsi"
 #define USE_PCIE 1
 
+/* Native PSCI supports CPU powerdown while the DSU remains on. */
+&cpu0 {
+	cpu-idle-states = <&CPU_SLEEP_0>;
+};
+
+&cpu1 {
+	cpu-idle-states = <&CPU_SLEEP_0>;
+};
+
+&cpu2 {
+	cpu-idle-states = <&CPU_SLEEP_0>;
+};
+
+&cpu3 {
+	cpu-idle-states = <&CPU_SLEEP_0>;
+};
+
+&cpu4 {
+	cpu-idle-states = <&CPU_SLEEP_0>;
+};
+
+&cpu5 {
+	cpu-idle-states = <&CPU_SLEEP_0>;
+};
+
+&cpu6 {
+	cpu-idle-states = <&CPU_SLEEP_0>;
+};
+
+&cpu7 {
+	cpu-idle-states = <&CPU_SLEEP_0>;
+};
+
 &{/timer_arch} {
-	/* WFI keeps the system counter running throughout suspend-to-idle. */
 	/delete-property/ arm,no-tick-in-suspend;
 };
 
