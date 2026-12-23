@@ -403,5 +403,6 @@ CONFIG_CAN_DEV=m
 CONFIG_CAN_NETLINK=y
 CONFIG_CAN_CALC_BITTIMING=y
 CONFIG_CAN_MCP251X=m
+CONFIG_CAN_GS_USB=m
 # Software-only SocketCAN validation without an attached controller
 CONFIG_CAN_VCAN=m
