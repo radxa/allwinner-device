@@ -1267,6 +1267,11 @@
 		pmu_irq_wakeup = <1>;
 		pmu_hot_shutdown = <1>;
 
+		watchdog {
+			compatible = "x-powers,axp2xx-watchdog";
+			status = "okay";
+		};
+
 		powerkey1: powerkey@1 {
 			compatible = "x-powers,axp2101-pek";
 			status = "okay";
